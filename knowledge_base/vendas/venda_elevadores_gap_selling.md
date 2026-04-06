@@ -10,7 +10,7 @@
 Use esse raciocínio para clientes engajados ou céticos sobre "Custo benefício" (Cost-to-Value). A IA vai focar na diferença gigante entre os estados. É crucial narrar o caso da Fita STM suja e cabos desgastados em que evitamos um problema drástico. Use números com contundência.
 
 ## Contexto
-O cliente pede descontos extremos na auditoria ou pede para adiar, não enxergando que uma pequena taxa de R$ X seria sua apólice contra uma substituição prematura de equipamentos que chega aos R$ 100.000,00+.
+O cliente pede descontos extremos na auditoria ou pede para adiar, não enxergando que a inspeção é uma fração dínfima do custo real de um acidente ou troca prematura. Para referência de escala de valor: a troca de um conjunto de fitas STM + rolamentos pode custar entre R$ 15.000 e R$ 50.000; a troca de cabos de tração pode superar R$ 80.000; e um acordo extrajudicial por acidente com passageiro raramente fica abaixo de R$ 100.000.
 
 ## Público-alvo
 Administradoras (que pensam com visão de fluxo de caixa) e Síndicos Profissionais.
@@ -30,12 +30,43 @@ Administradoras (que pensam com visão de fluxo de caixa) e Síndicos Profission
 
 ## A Abordagem GAP (História Real)
 Devemos incorporar o Case Central sempre que possível:
-> "Em uma de nossas +150 inspeções recentes em um condomínio vizinho, com 3 elevadores atestados como "normais", nossa Tecnologia 360º paralisou urgentemente 1 deles pois detectou desgaste agudo no cabo limitador de velocidade, e identificou muita fuligem na fita STM de outro — configurando desgaste trativo severo. A inspeção salva não só o passageiro, mas a vida financeira do conselho."
+> "Em uma de nossas +150 inspeções recentes em um condomínio com 3 elevadores — todos atestados como 'normais' pela própria empresa de manutenção — nossa Tecnologia 360º paralisou urgentemente 1 deles por desgaste agudo no cabo limitador de velocidade, e identificou fuligem densa na fita STM de outro elevador, configurando desgaste trativo severo. Nenhum dos problemas de dois dos três elevadores teriam sido detectado em tempo hábil pela vistoria visual convencional. A inspeção salvou não só os passageiros, mas o conselho de um passivo jurídico e uma troca emergencial milionária."
 
 ## Objeções comuns e respostas
-### Objeção: "Acho que não temos orçamento. A vistoria custa um pouco a mais, vai precisar de chamada-extra."
+### Objeção: "A vistoria custa um pouco a mais, vai precisar de chamada-extra."
 **Resposta Gap Selling:**
-"Entendo exatamente a preocupação com o caixa de hoje, {{nome_do_cliente}}. Porém, vamos separar os números: Qual é o seu custo mensal vs. a troca precipitada de um conjunto de cabos de tração e fitas STM que passam facilmente de dezenas de milhares de reais (isso se houver caixa reserva)? O nosso valor de Inspeção ou Auditoria Independente não se compara em escala. Na prática, você está adiando um investimento contido e previsível, flertando passivamente com um acidente sem cobertura jurídica e sem ter a expertise unificada com nossa tecnologia para se defender judicialmente. Queremos trazer para a sua gestão um lucro reverso — a economia dos danos prevenidos."
+"Entendo a preocupação com o caixa de hoje, {{nome_do_cliente}}. Vamos colocar na ponta do lápis: a troca precipitada de um conjunto de fitas STM + rolamentos fica entre R$ 15.000 e R$ 50.000. A substituição de cabos de tração pode ultrapassar R$ 80.000. Uma conciliação por acidente extrajudicial raramente fica abaixo de R$ 100.000. Nosso valor de Auditoria Independente 360º não se compara a esses números em nenhuma dimensão. Queremos trazer para a sua gestão o 'lucro reverso' — a economia dos danos prevenidos antes que virem emergência."
+
+### Objeção: "Mas a manutenção já inspecionou no mês passado e disse que está ok."
+**Resposta Gap Selling:**
+"Então está perfeito, {{nome_do_cliente}}. E aqui está exatamente o ponto: a manutenção faz vistoria visual e funcional — ela viu o que está visível. Nossa tecnologia mede vibração espectral em micrometros e capta anormalidades de rollamentos antes que eles sejam perceptíveis humanamente. Somos o raio-X, eles são o termometro. Os dois são necessários."
+
+## Base Técnica (Norma e item)
+- **Norma:** ABNT NBR 16042:2012
+- **Requisito:** Análise de vibração e ruído com sensores digitais e rastreabilidade metroloógica.
+- **Observação:** Os valores de referência (R$ 15.000 – R$ 100.000+) são estimativas baseadas em orçamentos reais registrados em nosso portfólio. Validar com o cliente se já tiver orçamentos em mãos.
+
+## Exemplos de mensagens
+### Exemplo 1: Abertura com Gatilho Numérico (WhatsApp)
+"{{nome_do_cliente}}, só uma reflexão rápida: a troca de cabo de tração de 1 elevador pode custar +R$ 80.000. Nossa Auditoria 360º custa uma fração disso e entrega laudo ART-CREA. Se os cabos estiverem ótimos, confirmamos. Se estiverem no limite, você decide com dados — não de surpresa. Faz sentido conversarmos?"
+
+### Exemplo 2: Mensagem com Case Real
+"Olá {{nome_do_cliente}}, Georgio da Proton. Recentemente inspecionamos um condomínio com 3 elevadores 'todos em dia'. Paralisamos 1 por risco no cabo limitador e identificamos fuúigem crítica na fita STM de outro. Dois sinistros prevenidos em uma única visita. Isso pode acontecer no {{condominio}}. Posso te enviar um recorte do laudo para visualização?"
+
+## O que evitar
+- Revelar os valores de troca de peças sem contextualizarmos o GAP primeiro.
+- Usar a história do case sem adaptá-la ao contexto do cliente (ex: se ele tem 1 elevador, ajustar proporcionalidade).
+- Prometer valores fixos de orçamento antes da vistoria técnica de escopo.
+
+## Referências
+- ABNT NBR 16042:2012
+- Orçamentos reais de portfolio Proton (Uso interno — não citar fornecedor ou condomínio)
+- www.protoncd.com.br/analise-vibracao-elevadores.html
+
+## Notas Operacionais
+- O arquivo Gap Selling é ativado quando o cliente objeta preço ou adia a decisão.
+- Sempre contextualizar os números antes de citá-los (explicar o que é fita STM se o público for leigo).
+- Após usar o case real, avançar para CTA imediatamente enquanto o impacto emocional está alto.
 
 ## Call to action (Próximo Passo)
 "Vamos marcar uma apresentação de 10 minutos para eu te demonstrar o relatório com Análise Espectral FFT que entregamos aos nossos clientes finais?"

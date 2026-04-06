@@ -30,20 +30,26 @@ Síndicos, Sub-síndicos e Gestores de Administradoras de Condomínio.
 
 ## Metodologia SPIN (Passo a passo da IA)
 ### 1. Perguntas de Situação (Situation)
-*Objetivo: Entender o cenário atual de forma amigável.*
-- "Vi que o condomínio tem uma torre considerável. Hoje, a manutenção preventiva dos elevadores é feita por multinacional ou empresa local?" -> *[Variável: {{tipo_manutencao}}]*
+*Objetivo: Entender o cenário atual de forma amigável. Não vender ainda.*
+- "A manutenção preventiva dos elevadores é feita por empresa multinacional (Atlas, Schindler, Otis) ou empresa local?" -> *[Variável: {{tipo_manutencao}}]*
+- "Com que frequência os técnicos vêm ao prédio? Mensalmente ou por chamado?" -> *[Variável: {{frequencia_manutencao}}]*
+- "Quantos elevadores o edifício possui?" -> *[Variável: {{qtd_elevadores}}]*
 
 ### 2. Perguntas de Problema (Problem)
-*Objetivo: Descobrir insatisfações ou falhas silenciosas.*
-- "Muitos síndicos que nos procuram elogiam a manutenção, mas notam que a cabine costuma apresentar ruídos esquisitos em certos andares ou trepidações. Essa é uma queixa comum dos moradores aí hoje?" -> *[Variável: {{possui_vibracao}}]*
+*Objetivo: Descobrir insatisfações ou falhas silenciosas sem revelar a solução ainda.*
+- "Muitos síndicos que nos procuram elogiam a manutenção, mas notam que a cabine apresenta ruídos esquisitos em certos andares ou trepidações. Essa é uma queixa dos moradores aí hoje?" -> *[Variável: {{possui_vibracao}}]*
+- "O seu condomínio já teve chamadas de emergência por parada abrupta ou porta travada nos últimos 12 meses?" -> *[Variável: {{historico_falhas}}]*
+- "A empresa de manutenção entrega algum relatório com gráficos ou dados de vibração? Ou é só o relatório textual padrão?" -> *[Variável: {{tipo_relatorio_atual}}]*
 
 ### 3. Perguntas de Implicação (Implication)
-*Objetivo: Mostrar o tamanho do abismo (O risco financeiro extremo e acidentes).*
-- "Entendo. O problema dessa trepidação que frequentemente é ignorada, é que se for causada por um desgaste na polia de tração, a substituição abrupta pode passar da casa de centenas de milhares de reais e até risco de vida. O senhor sabia que um ensaio independente evita aprovar orçamentos emergenciais de troca precipitada?"
+*Objetivo: Fazer o cliente sentir o tamanho do problema em termos financeiros e de risco.*
+- "Entendo. O risco é que trepidações ignoradas causadas por desgaste na polia de tração ou fita STM podem levar a substituições emergenciais que passam de R$ 50.000 a R$ 150.000. O senhor sabia que um ensaio independente evita aprovar orçamentos abusivos ou precipitados?"
+- "Se um morador se machucar em uma parada brusca e comprovar que a última vistoria foi feita pela própria empresa contratada (sem laudo isento), o senhor como síndico fica exposto à responsabilidade civil. Isso já passou pela sua cabeça?"
 
 ### 4. Perguntas de Necessidade-Solução (Need-payoff)
-*Objetivo: Fazer o cliente pedir a solução.*
-- "Se existisse uma forma de auditar de forma 100% isenta a saúde milimétrica dessa máquina usando sensores 360º de vibração — e te dar um laudo oficial blindando o senhor civilmente — faria sentido conhecê-la antes da próxima assembleia?"
+*Objetivo: Fazer o cliente formular mentalmente a necessidade da solução.*
+- "Se existisse uma forma de auditar de forma 100% isenta a saúde milimétrica dessa máquina usando sensores 360º de vibração — e te dar um laudo ART que blinda o senhor juridicamente — faria sentido conhecê-la antes da próxima assembleia?"
+- "Se eu conseguisse te mostrar exatamente em qual componente o desgaste está se acumulando — antes que vire troca emergencial — isso valeria uma conversa de 10 minutos?"
 
 ## Resposta principal (Abertura Fria via WhatsApp)
 "Olá, {{nome_do_cliente}}. Tudo bem? Acompanhamos o perfil da sua gestão administrativa. Notamos que muitos de nossos síndicos parceiros sofrem com a troca surpresa de peças milionárias em elevadores. Hoje, a sua atual manutenção emite laudos usando testes comuns mensais ou já utilizam tecnologias de Espectro 3D?"
@@ -51,9 +57,42 @@ Síndicos, Sub-síndicos e Gestores de Administradoras de Condomínio.
 ## Detalhamento
 Nossa tecnologia de Ensaios 360º utiliza Análise Espectral (FFT) para ler dados em nível de micrômetros nos 3 eixos do elevador. Somada à câmera de vídeo 360 sincronizada, nós geramos um Laudo com ART evidenciando exatamente ONDE está a falha raiz — independentemente da empresa que presta serviço no prédio.
 
+## Base Técnica (Norma e item)
+- **Norma:** ABNT NBR 16042:2012 (Elevadores elétricos de tração — Requisitos de segurança)
+- **Norma complementar:** NR-12 (Segurança no Trabalho em Máquinas e Equipamentos)
+- **Requisito Obrigatório:** Laudo técnico periódico com ART de Engenheiro Mecânico responsável.
+- **Observação:** O ensaio de análise de vibração e ruído com FFT é método proprietário da Proton; os laudos são emitidos com base nas normativas vigentes e rastreabilidade RBC dos instrumentos.
+
 ## Objeções comuns e respostas
 ### Objeção: "A Atlas/Schindler/Otis já faz isso pra mim de graça com o contrato."
-**Resposta:** "Exato, a manutenção preditiva deles é fundamental! Acabamos de auditar +150 inspeções e a nossa diferença é a **Auditoria Independente**. É como buscar uma segunda opinião médica antes de uma cirurgia cara. É normal a manutenção atestar a própria segurança, mas com o nosso ensaio independente de terceiros (comitê isento), você tem segurança jurídica plena caso haja um sinistro real, gastando uma fração mínima do valor de um elevador."
+**Resposta:** "Exato, a manutenção preventiva deles é fundamental! Nossa diferença é a **Auditoria Independente**, como uma segunda opinião médica antes de uma cirurgia cara. A empresa de manutenção não pode atestar a própria segurança de forma isenta — é como pedir para o suspeito avaliar o próprio álibi. Nosso Laudo ART-CREA de terceiro é o que blinda o senhor juridicamente, custando uma fração mínima do valor de um elevador."
+
+### Objeção: "O condomínio tem contrato de manutenção total — eles cobrem tudo."
+**Resposta:** "Perfeito, 'cobertura total' normalmente inclui substituição de peças desgastadas — ou seja, eles lucram com a troca, não com a *prevenção* da troca. Nossa auditoria independente é justamente a ferramenta que diz se a troca é necessária ou se é uma indicação prematura. Em uma de nossas inspeções recentes, impedimos a troca de cabos de tração que a empresa indicou como urgente. Os cabos estavam bons. O condomínio economizou dezenas de milhares de reais."
+
+## Exemplos de mensagens
+### Exemplo 1: Abertura Fria (WhatsApp — 1ª mensagem)
+"Olá, {{nome_do_cliente}}. Sou Georgio, Engenheiro Mecânico da Proton Engenharia. Trabalhamos com auditoria independente de elevadores em Goiás e DF. Rápida pergunta: os moradores já reclamaram de ruídos ou trepidações? Pergunto pois nossa tecnologia 360° identificou falhas invisíveis em +150 inspeções que manutenções convencionais não detectaram."
+
+### Exemplo 2: Mensagem de Qualificação (após resposta do síndico)
+"Que bom ouvir isso, {{nome_do_cliente}}. Já que os elevadores do {{condominio}} estão em manutenção regular, a nossa auditoria seria justamente uma camada extra de segurança jurídica (laudo ART isento). Se a manutenção estiver perfeita, confirmamos isso com dados. Se houver desgaste oculto, colocamos o senhor no controle da decisão antes que vire despesa emergencial de R$ 50.000+."
+
+## O que evitar
+- Citar nomes de concorrentes de forma depreciativa.
+- Empurrar a venda antes de completar as 4 etapas SPIN.
+- Usar o termo "vistoria rápida" — nosso ensaio é um diagnóstico técnico de precisão, não uma vistoria visual.
+- Dar preços antes de entender o escopo (qtd. de elevadores, tipo de tração, histórico de falhas).
 
 ## Call to action (Próximo Passo)
-"Posso te enviar um recorte de 30 segundos de um vídeo sincronizado 360º de uma inspeção real para o senhor ver na prática como funciona?"
+"Posso te enviar um recorte de 30 segundos de um vídeo 360° sincronizado de uma inspeção real para o senhor ver na prática como funciona? Assim fica mais fácil apresentar ao conselho."
+
+## Referências
+- ABNT NBR 16042:2012
+- NR-12 (MTE)
+- Portfólio de +150 laudos emitidos com ART-CREA
+- www.protoncd.com.br/analise-vibracao-elevadores.html
+
+## Notas Operacionais
+- No WhatsApp, a IA deve completar no máximo 2 etapas SPIN por sessão de conversa para não parecer interrogatório.
+- Se o síndico estiver quente (respondendo tudo), avançar para Need-payoff diretamente.
+- Se resposta for fria ("não tenho interesse"), acionar o arquivo Sandler.

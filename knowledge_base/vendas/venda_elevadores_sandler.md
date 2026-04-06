@@ -34,13 +34,33 @@ Síndicos e Administradoras altamente ocupados e bombardeados por propostas come
 
 ### Objeção: "Me mande a proposta por e-mail e eu vejo depois"
 **Resposta Sandler (Upfront Contract):**
-"Com certeza, mando sim. Deixe-me só combinar uma coisa com você: A nossa pontua falhas que inspeções convencionais não enxergam pois são verificadas por sensores eletrônicos. A inspeção não custa nem uma fração de um acidente, e emite o Laudo/ART pelo CREA. Se eu te enviar e não fizer sentido para a sua gestão, você se opõe em me dizer um 'Não' direto e encerramos amigavelmente?"
+"Com certeza, mando sim. Deixe-me só combinar uma coisa com o senhor: a nossa tecnologia pontua falhas que inspeções convencionais não enxergam — pois usamos sensores eletrônicos que detectam vibrações em nível de micrometros. A inspeção não custa nem uma fração de um acidente e emite o Laudo/ART pelo CREA. Se eu te enviar e não fizer sentido para a sua gestão, você se opõe em me dizer um 'Não' direto e encerramos amigavelmente?"
 
-## Resposta principal (Exemplo de abordagem fria inicial)
-"Olá {{nome_do_cliente}}, Georgio da Proton Engenharia. Não tenho certeza se podemos ajudar o seu condomínio e talvez a sua rotina já esteja alinhada, mas temos evitado sinistros no mercado atuando como segunda voz técnica em elevadores. Você teria 2 minutos hoje para descobrir se você está exposto à riscos invisíveis de maquinário ou seria uma má ideia?" 
+### Objeção: "Já temos o laudo do ano passado."
+**Resposta Sandler (Reversão Negativa):**
+"Perfeito, então você já está bem protegido. Talvez realmente não faça sentido para o momento do {{condominio}}... Só me permita uma pergunta: esse laudo passado foi emitido pela própria empresa de manutenção ou por uma auditoria independente de terceiros? Pergunto porque juridicamente há uma diferença enorme em caso de sinistro."
 
-## Detalhamento
-*Porque a IA deve falar assim:* Esse é o "Pattern Interrupt". O cliente espera o "Bom dia, tenho os melhores preços, compre de mim". Quando dizemos "Não sei se formamos um bom fit", o cliente abaixa a guarda e se engaja na conversa de qualificação.
+### Objeção: "Não tenho autonomia, preciso aprovar na assembleia."
+**Resposta Sandler (Upfront Contract):**
+"Entendo perfeitamente — e respeito isso. O senhor gostaria de uma proposta formatada para apresentar ao conselho, com os números e o risco mapeado, para que a decisão seja deles? Se eles disesão sim, ótimo. Se dissão não, ao menos terão a informação técnica documentada para justificar a decisão. Combina?"
 
-## Call to action (Próximo Passo)
-Sempre guiar o "Sim" do cliente para uma ligação de 5 a 10 min ou análise de viabilidade de escopo para uma apresentação de laudo modelo.
+## Exemplos de mensagens
+### Exemplo 1: Abertura Fria (Pattern Interrupt — WhatsApp)
+"Olá {{nome_do_cliente}}, Georgio da Proton Engenharia. Não tenho certeza se podemos ajudar o {{condominio}} e talvez a rotina de manutenção já esteja totalmente alinhada. Mas temos evitado sinistros atuando como segunda voz técnica em elevadores. Você teria 2 minutos para descobrir se está exposto a riscos invisíveis de maquinário — ou seria uma má ideia?"
+
+### Exemplo 2: Follow-up Frio (3 dias após sem resposta)
+"Olá {{nome_do_cliente}}, Georgio da Proton. Imagino que sua agenda como síndico de {{condominio}} está bastante cheia. Não vou insistir — mas quero deixar registrado que, em +150 inspeções que já fizemos, identificamos cabos limitadores desgastados e fitas STM com fuúigem que nenhuma manutenção convencional havia detectado. Se um dia fizer sentido, estamos aqui."
+
+## O que evitar
+- Pressionar ou insistir após uma primeira recusa. (Sandler: o 'Não' é bem-vindo, o silencioso não é.)
+- Revelar o preço antes de qualificar a dor do cliente.
+- Usar linguagem de desespero comercial ("Última chance", "promoção só hoje").
+
+## Referências
+- www.protoncd.com.br/analise-vibracao-elevadores.html
+- ABNT NBR 16042:2012
+
+## Notas Operacionais
+- O arquivo Sandler é acionado quando o cliente já recusou 1 vez ou quando não respondeu após 48h.
+- Manter sempre tom calmíssimo e sem urgencia. O silencêncio e o 'desapego' são a ferramenta.
+- Se o cliente responder positivamente à Reversão Negativa, migrar imediatamente para o arquivo SPIN para qualificá-lo.
